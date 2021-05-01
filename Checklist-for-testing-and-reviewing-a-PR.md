@@ -7,7 +7,7 @@
 ## Checklist before merging a PR
 
 * The `CHANGES` file must be updated, at least for new features and user-facing enhancements.
-* The CI checks must be green (otherwise in case of spurious failure, you may want to append an excerpt of the failing log in [issue #537](https://github.com/ProofGeneral/PG/issues/537).
+* The CI checks must be green (otherwise in the case of a "spurious failure", you may want to append an excerpt of the failing log in [issue #537](https://github.com/ProofGeneral/PG/issues/537)).
 * Each non-trivial PR should have been tested by one maintainer (see the [Guidelines](#guidelines-to-fetch-and-test-a-pull-request-say-pr-200-locally) above)
 * Ideally, the standard Elisp conventions (recommended by [MELPA](https://github.com/melpa/melpa/blob/master/CONTRIBUTING.org#making-your-package-ready-for-inclusion) maintainers: [Emacs Lisp conventions](https://www.gnu.org/software/emacs/manual/html_node/elisp/Tips.html) & [Emacs Lisp Style Guide](https://github.com/bbatsov/emacs-lisp-style-guide)) should be followed for the added code.
 
