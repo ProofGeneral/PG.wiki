@@ -33,4 +33,4 @@ But for merging PRs, we should rather use `Merge` or `Merge/Squash`:
   1. there is no mention anywhere of the PR number in the generated commits messages;
   2. and the resulting commits are not GPG-signed (cf. the missing `Verified` badge on those commits).
   
-  *actually `Merge/Rebase` might be handy only in the case of "nested PR merging" (namely: we would `Merge/Rebase` an intermediate PR into a feature branch (for which the intermediate PR number would be useless), then create a subsequent PR, and finally `Merge` it from the feature branch to the `master` branch istelf)*.
+  *actually `Merge/Rebase` might be handy only in the case of "nested PR merging" (namely: we would `Merge/Rebase` an intermediate PR into a feature branch (for which the intermediate PR number would be useless), then create a subsequent PR, and finally `Merge` it from the feature branch to the `master` branch itself)*.
