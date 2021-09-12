@@ -18,3 +18,19 @@
   > This practice helps avoid name conflicts, since all global variables in Emacs Lisp share the same name space, and all functions share another name space.
   >
   > Use two hyphens to separate prefix and name if the symbol is not meant to be used by other packages. 
+
+## Merging a PR
+
+There are 3 PR merging strategies in GitHub (`Merge`, `Merge/Squash`, `Merge/Rebase`).
+
+But for merging PRs, we should rather use `Merge` or `Merge/Squash`:
+
+* `Merge` is always a good, standard choice;
+
+* `Merge/Squash` is especially fine if we don't want to keep the commit history of the PR branch **or if the PR already contains only one commit**;
+
+* whereas **`Merge/Rebase` has two drawbacks**:
+  1. there is no mention anywhere of the PR number in the generated commits messages;
+  2. and the resulting commits are not GPG-signed (cf. the missing `Verified` badge on those commits).
+  
+  *actually `Merge/Rebase` might be handy only in the case of "nested PR merging" (namely: we would `Merge/Rebase` an intermediate PR into a feature branch (for which the intermediate PR number would be useless), then create a subsequent PR, and finally `Merge` it from the feature branch to the `master` branch istelf)*.
